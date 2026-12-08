@@ -11,4 +11,4 @@ Moderate/ - 5 Moderate LeetCode problem solutions in C
 
 Hard/ - 2 Hard LeetCode problem solutions in C
 
-Implementation/ - Student details, LeetCode profile link, and repository information
+Implementation/README.md - Student details, LeetCode profile link, and repository information
